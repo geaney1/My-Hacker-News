@@ -104,6 +104,8 @@ h2 {
 }
 
 .summary {
+  // Keeps its one line of height while empty (during loading), so the heading above does not move.
+  min-height: 1lh;
   margin: 0;
   color: var(--color-text-muted);
   font-size: 0.875rem;

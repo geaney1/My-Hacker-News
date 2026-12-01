@@ -1,11 +1,11 @@
 <div class="toolbar">
   <div class="heading">
     <h2 id="stories-heading">Stories</h2>
-    @if (!store.error() && !store.isLoading()) {
-      <p class="summary" role="status">
+    <p class="summary" role="status">
+      @if (!store.error() && !store.isLoading()) {
         Showing {{ store.stories().length }} of {{ store.totalStories() }} stories
-      </p>
-    }
+      }
+    </p>
   </div>
 
   <div class="filters" role="group" aria-label="Filters">
